@@ -1,0 +1,66 @@
+// =============================
+// カラー変数
+// =============================
+
+// プライマリー
+$primary: #3490dc;
+$primary-light: #6cb2eb;
+$primary-dark: #2779bd;
+
+// セカンダリー
+$secondary: #ffed4a;
+$secondary-light: #fff382;
+$secondary-dark: #f2d024;
+
+// ニュートラル
+$white: #ffffff;
+$black: #000000;
+$gray-100: #f7fafc;
+$gray-200: #edf2f7;
+$gray-300: #e2e8f0;
+$gray-400: #cbd5e0;
+$gray-500: #a0aec0;
+$gray-600: #718096;
+$gray-700: #4a5568;
+$gray-800: #2d3748;
+$gray-900: #1a202c;
+
+// ステータス
+$success: #38c172;
+$warning: #ffed4a;
+$danger: #e3342f;
+$info: #6cb2eb;
+
+// =============================
+// テーマカラー（CSS Variables）
+// =============================
+
+:root {
+    // ライトモード（デフォルト）
+    --color-text-primary: #1a202c;
+    --color-text-secondary: #4a5568;
+    --color-text-disabled: #a0aec0;
+    --color-text-hover: #0094f7;
+
+    --color-bg-primary: #ffffff;
+    --color-bg-secondary: #f7fafc;
+    --color-bg-hover: #edf2f7;
+
+    --color-border-primary: #000000;
+    --color-border-secondary: #cbd5e0;
+}
+
+[data-theme='dark'] {
+    // ダークモード
+    --color-text-primary: #f7fafc;
+    --color-text-secondary: #a0aec0;
+    --color-text-disabled: #4a5568;
+    --color-text-hover: #0094f7;
+
+    --color-bg-primary: #1a202c;
+    --color-bg-secondary: #2d3748;
+    --color-bg-hover: #4a5568;
+
+    --color-border-primary: #f7fafc;
+    --color-border-secondary: #4a5568;
+}

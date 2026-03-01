@@ -1,0 +1,47 @@
+// =============================
+// Flex ミックスイン
+// =============================
+
+// 上下左右中央揃え
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// 上下中央揃え・左寄せ
+@mixin flex-center-left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+// 上下中央揃え・右寄せ
+@mixin flex-center-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+// 上下中央揃え・両端揃え（ヘッダーなど）
+@mixin flex-center-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+// 縦並び・上下左右中央揃え
+@mixin flex-column-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+// 縦並び・上寄せ
+@mixin flex-column-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
